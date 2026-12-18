@@ -25,5 +25,3 @@ This website main philosophy, is catering to the readers. Removing the author, t
 without losing its essence. Current book-finder websites lack an identity, and reader empowerment. The idea here, is to cater to the readers, what do they want, and need to make reader better. Simply, my theory is they 
 require their own space, where they can be most free. So, purposefully, remove authors and publishers, and allow readers to see the bigger picture. Having a place they can grow with. As these other websites, readers are
 pushed and squeezed, and simply viewed monetarily. This is removed here, the website objective is to grow its users and in tangentially, rub off on that growth, with that growth being, cataloguing, reviewing, reading stories.
-
-With the the project explained, I will move on to the 
